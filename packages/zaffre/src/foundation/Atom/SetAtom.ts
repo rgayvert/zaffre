@@ -31,4 +31,7 @@ export class SetAtom<T> extends Atom<Set<T>> {
       this.performActionsAndDerivations();
     }
   }
+  setValues(values: T[]): void {
+    this.set(new Set(values));
+  }
 }

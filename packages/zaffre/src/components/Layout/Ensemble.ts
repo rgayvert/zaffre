@@ -145,8 +145,8 @@ const ViewEnsemble = <T extends string>(
 
   if (options.mode === "single") {
     currentKey.addAction((key) => {
-      pool.clear();
-      key && pool.add(key);
+      pool.setValues(key ? [key] : []);
+      //key && pool.add(key);
     });
   } else {
     currentKey.addAction((key) => key && addToPool(pool, key, currentKey.previousVal || "", reloadList));

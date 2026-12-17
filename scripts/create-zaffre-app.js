@@ -145,7 +145,7 @@ packageJson = `{
   "license": "ISC",
   "devDependencies": {
     "path": "^0.12.7",
-    "vite": "5.2.10",
+    "vite": "8.3.5"
   }
 }
 `;
